@@ -304,12 +304,6 @@ path = "/home/zauberin/Pictures/Wallpapers/645d1ea506d8d_Cosmere-Tress-Wallpaper
 [wallpaper.monitors.eDP-1]
 path = "/home/zauberin/Pictures/Wallpapers/645d1ea506d8d_Cosmere-Tress-Wallpaperv1SMALL.thumb.png.860b874c685016fece28a8b0b0a69092.png"
 
-[[wallpaper.favorite]]
-builtin_palette = "Eldritch"
-palette_source = "builtin"
-path = "/home/zauberin/Pictures/Wallpapers/645d1ea506d8d_Cosmere-Tress-Wallpaperv1SMALL.thumb.png.860b874c685016fece28a8b0b0a69092.png"
-theme_mode = "dark"
-
 [weather]
 unit = "imperial"
 
